@@ -7,6 +7,8 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/rightlife-nutritional-centre-app/',
+
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +16,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
-          id: '/',
+         id: '/rightlife-nutritional-centre-app/',
           name: 'RR Wellness Team',
           short_name: 'RR Wellness',
           description:
@@ -22,12 +24,12 @@ export default defineConfig(() => {
           theme_color: '#0E3B2E',
           background_color: '#0E3B2E',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+         start_url: '/rightlife-nutritional-centre-app/',
+         scope: '/rightlife-nutritional-centre-app/',
           orientation: 'portrait-primary',
           icons: [
             {
-              src: '/pwa-192x192.png',
+             src: '/rightlife-nutritional-centre-app/pwa-192x192.png'
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
