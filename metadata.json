@@ -1,0 +1,6 @@
+{
+  "name": "RR Wellness Team",
+  "description": "Simple, modern health awareness, BMI tracking, daily wellness records, nutrition guidance, client management, reports, and appointment booking platform for RR Wellness Team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
