@@ -8,7 +8,6 @@ import {VitePWA} from 'vite-plugin-pwa';
 export default defineConfig(() => {
   return {
     base: '/rightlife-nutritional-centre-app/',
-
     plugins: [
       react(),
       tailwindcss(),
